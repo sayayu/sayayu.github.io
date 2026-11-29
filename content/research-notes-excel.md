@@ -1,9 +1,37 @@
 ---
 title: "Excel週次リサーチノート"
-date: 2026-11-22
+date: 2026-11-29
 ---
 
 このページは、Excel・XLOOKUP・Excel関数・Excel業務効率化などのキーワードを軸に、週次で自動収集した注目記事・話題をまとめたリサーチノートです。
+
+## 2026-11-29
+
+### 1. Microsoftが「Excelの2026年11月アップデート」を発表 ― Windows版に数式エラー解説カード、Copilot会計スキル・PivotTableグループ化(Insider)・モデル選択肢拡充も
+
+- 概要: Microsoftは2026年11月24日(現地時間)、Excel公式ブログで11月の月例アップデートを発表した。Web版で先行提供されていた、数式エラーの原因と解決策を示す解説カードがWindows版(バージョン2611・ビルド16.0.20625.20000以降)にも展開され、エラーセルのインジケーターからCopilotに診断・修正を依頼できるようになった。あわせてCopilot in Excelには、残高・取引の照合や仕訳の下書き、計画と実績の差分析などを行う会計スキルの拡充、読み取り専用ブックでもCopilotとチャットできる機能、Insider向けにCopilotの支援でPivotTableをグループ化できる機能が追加され、利用可能なAIモデルの選択肢も広がった。日本では窓の杜が11月26日付で詳報し、Yahoo!ニュース・MSNにも転載されている。
+- 注目ポイント: 派手な新機能というより、「数式エラーを直感的に理解できるようにする」「読み取り専用でもCopilotを使える」といった、日々の細かな使い勝手に効いてくる改善が並んだ回。特に数式エラー解説カードは、エラーの原因究明という品質管理・デバッグの実務に直結するテーマであり、本ノートの関心軸からも継続して注視したい。一方でPivotTableのグループ化をCopilotに任せる機能は、グルーピングの判断根拠が見えにくい「ブラックボックス化」のリスクもこれまで指摘されてきており、便利さと検証可能性のバランスが今後の論点になりそうだ。
+- 出典:
+  - [「Excel」の2026年11月更新 ～数式エラーの原因・解決カードがWindows版にも | 窓の杜](https://forest.watch.impress.co.jp/docs/news/2159306.html)
+  - [「Excel」の2026年11月更新 ～数式エラーの原因・解決カードがWindows版にも(窓の杜) | Yahoo!ニュース](https://news.yahoo.co.jp/articles/322d80bc6c053dd99c7d96914e5c5242d51149d7)
+  - [Here are all the new features Microsoft added to Excel in November 2026 | Neowin](https://www.neowin.net/news/here-are-all-the-new-features-microsoft-added-to-excel-in-november-2026/)
+  - [Microsoft Excel received these new features in November 2026 | Windows Report](https://windowsreport.com/microsoft-excel-new-features-november-2026/)
+
+### 2. 「Claude for Excelは数式を直してくれる ― では“Claudeのチェック”は誰がする?」とTechRepublicが問題提起
+
+- 概要: TechRepublicは2026年11月17日、AnthropicのAIアシスタント「Claude」をExcelに組み込むアドイン「Claude for Excel」について、数式の不具合診断やワークブック編集を代行してくれる便利さを認めつつ、計算結果の正しさ・データの機密性・セキュリティという3つの観点で、利用者自身による確認が依然不可欠だと指摘する記事を公開した。Anthropic自身のヘルプページも、Claudeがワークブックに加えた変更をすべて明示する仕組みを説明し、保存・共有前に必ず内容を確認するよう案内している。
+- 注目ポイント: 「AIが数式を直してくれる」という利便性の裏にある「結局だれが・どう検証するのか」という論点を正面から取り上げた記事で、本ブログが継続して追ってきた「AIが仕上げた計算結果をそのまま信じてよいか」という品質管理テーマと直接重なる。Anthropicのサポートページがスプレッドシートの内容に悪意ある指示を仕込む「プロンプトインジェクション」のリスクを明記している点も、業務でAIアドインを使う際のセキュリティレビューの必要性を示す事例として参考になる。MicrosoftのCopilotだけでなく、Claude・ChatGPTなど複数のAIがExcelへの組み込みを競う中、どのツールでも「出力の検証」が共通の論点になっている点がうかがえる。
+- 出典:
+  - [Claude for Excel Can Fix Your Formulas — but Who Checks Claude? | TechRepublic](https://www.techrepublic.com/article/news-claude-for-excel-formula-security/)
+  - [Claude for Excel | Anthropic Support](https://support.claude.com/en/articles/12650343-claude-for-excel)
+
+### 3. Microsoft Excel World Championship 2026決勝が11月30日からラスベガスで開幕 ― 各国代表の戦いに注目
+
+- 概要: ニュージーランドのメディアThe Spinoffは2026年11月20日、同国初の「全国Excel選手権」優勝者ティモシー・シュー氏を紹介する記事を公開した。同氏は2026年11月30日からラスベガスで開催されるMicrosoft Excel World Championship(MEWC)2026決勝に、ニュージーランド代表として出場する。英国・オーストラリア・アイルランドなど各国代表とともに戦うことになり、2025年大会優勝者のDiarmuid Early選手はアムステルダム予選を制し、決勝への直接シード権を既に獲得していると報じられている。
+- 注目ポイント: 本ノートで継続的に追ってきたExcel eスポーツ(MEWC)シーズンが、いよいよ決勝を迎える段階に入った点が注目される。業務ソフトであるExcelを「競技」として報じる記事が、ニュージーランドのような一般メディアにも広がっている点は、表計算ソフトが持つ文化的な広がりを示す事例として興味深い。
+- 出典:
+  - [Freak in the sheets: Meet New Zealand's first-ever national Excel champion | The Spinoff](https://thespinoff.co.nz/society/20-11-2026/meet-new-zealands-first-ever-excel-national-champion)
+  - [Excel esports comes to Amsterdam: Inside the 2026 European Open | Microsoft Excel Blog (Tech Community)](https://techcommunity.microsoft.com/blog/excelblog/excel-esports-comes-to-amsterdam-inside-the-2026-european-open/4523081)
 
 ## 2026-11-22
 
