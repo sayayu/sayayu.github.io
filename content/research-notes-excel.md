@@ -554,3 +554,25 @@ date: 2026-11-29
 - 注目ポイント: 個々のニュース記事だけでは追いきれないロードマップ全体の動きを俯瞰できる内容で、IT管理者・情報システム部門の担当者が月次アップデートを把握する際の定番参照先として繰り返し引用されている。
 - 出典:
   - [Microsoft 365 Roadmap Updates July 2026 | Level Up M365](https://levelupm365.com/2026/07/01/microsoft-365-roadmap-updates-july-2026/)
+
+## 2026-12-06
+
+### 1. Excelに新関数「ENTITY」「ドット関数」群が登場 ― Copilotのデータ接続・ライブPivotTable機能も同時発表
+
+- 概要: Microsoftは2026年12月1日(現地時間)、ラスベガスで開催中のMicrosoft Excel World Championship(MEWC)2026の会場で、Excel本体の新関数とCopilot in Excelの機能拡張をあわせて発表した。複数の項目(名前付きフィールド)を1つのセルにまとめて保持できる「ENTITY」関数と、そこから項目を参照・追加・削除する9種類の「ドット関数」(.SetFields()など)、数値の書式を指定する「FORMATNUMBER」関数を含む計11個の新関数が、Windows/Mac版のMicrosoft 365 Insider Betaチャネルおよびウェブ版で順次展開を開始した。Copilot側では、Power BIのセマンティックモデルへの接続、会話から生成するライブPivotTable、パートナー製プラグインによる外部データ取得などの拡張が案内されている。窓の杜(Impress Watch)も同日付で日本語記事を公開した。
+- 注目ポイント: 9月に話題となった「1セルに複数値(リスト・配列)」機能に続き、今度は「1セルに構造化されたレコード(名前付きフィールドの集合)を持たせる」というさらに大胆な拡張であり、Neowin・Help Desk Geek・独Borncityなど海外メディアが相次いで報じた。Help Desk Geekが「プレビュー機能ゆえ、まずは本番用ブックとは別のコピーで試すべき」と注意を促している点は、新しいデータモデルを実務に取り込む際の検証の重要性を示す事例として参考になる。「関数の達人」が集う世界選手権の場で発表されたタイミングも含め、XLOOKUP登場時と同様に表計算の基本モデルの転換点として、今後の普及・既存数式との互換性への影響を継続して注視したい。
+- 出典:
+  - [A More Powerful Excel: New Functions and Copilot Capabilities | Microsoft Tech Community (Excel Blog)](https://techcommunity.microsoft.com/blog/excelblog/a-more-powerful-excel-new-functions-and-copilot-capabilities/4573868)
+  - [Microsoft shares what new Excel dot & entity functions are | Neowin](https://www.neowin.net/news/microsoft-shares-what-new-excel-dot--entity-functions-are/)
+  - [Excel ENTITY and Dot Functions Enter Preview: What Changes | Help Desk Geek](https://helpdeskgeek.com/microsoft-excel-entity-dot-functions/)
+  - [Excel: Microsoft kündigt 11 neue Funktionen für komplexe Datentypen an | Born's Tech and Windows World](https://borncity.com/news/excel-microsoft-kuendigt-11-neue-funktionen-fuer-komplexe-datentypen-an/)
+  - [新関数「ENTITY」「ドット関数」とCopilot機能拡張を発表(2026年12月1日) | 窓の杜](https://forest.watch.impress.co.jp/docs/news/2161546.html)
+
+### 2. Microsoft Excel World Championship 2026決勝 ― 中国代表Zhang Yunyi選手が大逆転で優勝、前年王者Diarmuid Early選手は早期敗退
+
+- 概要: 2026年12月2日前後(現地時間)、ラスベガスで開催されたMicrosoft Excel World Championship(MEWC)2026の決勝が行われ、中国代表のZhang Yunyi選手が優勝した。決勝では豪州代表Andrew Ngai選手が805点差という大差で試合を優勢に進めていたが、Zhang選手が終盤に猛追し、840点で逆転勝利。賞金20,000ドルとチャンピオンベルトを獲得した。イタリア代表Sergio Trifiletti選手が3位に入った一方、本ノートで9月以降継続して取り上げてきた前年王者・アイルランド代表のDiarmuid Early選手は2回戦で敗退した。
+- 注目ポイント: esportnow・TechNewsReel・Windows Forumなど複数の海外テックメディア・eスポーツメディアが一斉に結果を報じ、「終盤までの大差からの逆転優勝」という劇的な展開が話題を呼んだ。本ノートで継続的に追ってきたMEWC2026シーズンの集大成であり、業務ソフトであるExcelを「競技」として報じる記事が年々広がりを見せている。報道によって決勝の日付・形式(エリミネーション方式か、決勝進出者数が12名かなど)の記述に細かな差異があり、公式な大会記録の確定は今後の続報を待ちたい。
+- 出典:
+  - [Zhang Yunyi Wins the Microsoft Excel World Championship 2026 | esportnow](https://esportnow.com/news/microsoft-excel-world-championship-2026-winner/)
+  - [China's Zhang Yunyi Wins 2026 Microsoft Excel World Championship | TechNewsReel](https://technewsreel.com/big-tech-and-startups/china-s-zhang-yunyi-wins-2026-microsoft-excel-world-championship)
+  - [2026 Microsoft Excel World Championship: Zhang Yunyi Wins as Collegiate and Modeling Champions Crowned | Windows Forum](https://windowsforum.com/news/2026-microsoft-excel-world-championship-zhang-yunyi-wins-as-collegiate-and-modeling-champions-crowned.455255/)
