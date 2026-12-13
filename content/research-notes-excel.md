@@ -576,3 +576,34 @@ date: 2026-11-29
   - [Zhang Yunyi Wins the Microsoft Excel World Championship 2026 | esportnow](https://esportnow.com/news/microsoft-excel-world-championship-2026-winner/)
   - [China's Zhang Yunyi Wins 2026 Microsoft Excel World Championship | TechNewsReel](https://technewsreel.com/big-tech-and-startups/china-s-zhang-yunyi-wins-2026-microsoft-excel-world-championship)
   - [2026 Microsoft Excel World Championship: Zhang Yunyi Wins as Collegiate and Modeling Champions Crowned | Windows Forum](https://windowsforum.com/news/2026-microsoft-excel-world-championship-zhang-yunyi-wins-as-collegiate-and-modeling-champions-crowned.455255/)
+
+## 2026-12-13
+
+### 1. 2026年12月のPatch Tuesdayが過去最大規模を更新 ― Excel単体でも100件超の脆弱性修正、報道により件数に幅
+
+- 概要: Microsoftは2026年12月8日(米国時間)、2026年12月の月例セキュリティ更新プログラムを公開した。全体の修正件数は報道により1,323件〜1,541件と幅があるが(BleepingComputerは1,541件、Qualysは1,329件、Cybersecurity Newsは1,326件、日本マイクロソフトの発表を受けたCloud Watchは1,327件と報道)、いずれにせよ単月として過去最大規模の更新となった。Excel単体でも、ドイツのtutkit.comの集計によれば113件の脆弱性(うち緊急(Critical)級11件)が修正されており、前月(56件)からほぼ倍増している。QualysはExcelのリモートコード実行(RCE)脆弱性として、ネットワーク経由で未認証の攻撃者がコードを実行できる可能性のある境界外読み取り(out-of-bounds read)の不具合を挙げている。悪用が確認されたゼロデイはAzure API Management・Exchange Serverなど他製品に限られ、Excel自体に悪用済みの脆弱性は報告されていない。
+- 注目ポイント: 本ノートで10月・11月と連続して取り上げてきた「Excelは毎月のように大量の緊急級脆弱性の修正対象になる」という傾向が、12月にさらに規模を拡大する形で続いた。単月の総修正件数がここ数か月で繰り返し「過去最大」を更新し続けている点そのものが、BleepingComputer・Qualys・Cybersecurity Newsなど複数のセキュリティ専門メディアで話題になっており、件数の数え方(CVEの定義範囲)によって報道間で数百件規模の差が生じている点も、脆弱性情報の集計・検証の難しさを示す事例として興味深い。Excel単体の修正件数が前月比でほぼ倍増したことも踏まえ、年末に向けた適用計画の検討が呼びかけられている。
+- 出典:
+  - [Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days | BleepingComputer](https://bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days)
+  - [Microsoft Patch Tuesday, December 2026 Security Update Review | Qualys](https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review)
+  - [Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days | Cybersecurity News](https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/)
+  - [Office Security Update December: Excel | tutkit.com](https://www.tutkit.com/en/news/1380-office-security-update-december-excel)
+  - [マイクロソフトが12月の月例パッチ公開、悪用可能性の高い脆弱性を含む1327件を修正 | Impress Cloud Watch](https://cloud.watch.impress.co.jp/docs/news/2163124.html)
+
+### 2. 新関数「ENTITY」「ドット関数」、発表から1週間で専門家・コミュニティから慎重な評価相次ぐ ― Power BI連携の詳細も判明
+
+- 概要: 12月6日分で紹介した、1つのセルに名前付きフィールドの集合(レコード)を持たせる新関数「ENTITY」とそれを操作する9種類の「ドット関数」について、発表から1週間が経ち、より踏み込んだ検証記事が相次いだ。Help Desk Geekは、あくまでプレビュー機能であり、Windows/Mac版デスクトップでは現時点で先行提供されていないため、本番用の共有ブックでの利用は避け、まずは検証用コピーで試すべきだと改めて注意を促した。データ分析メディアdatastudios.orgは、プレビュー対象外の旧バージョンのExcelではENTITY関数が生成した値自体は表示できるものの、ドット関数は実行できないため、Beta未参加の同僚と共有すると再計算が正しく行われない可能性があると指摘している。あわせてWindows Reportは、今回の発表にPower BIのセマンティックモデルへの接続機能も含まれていたことを改めて詳報した。
+- 注目ポイント: 発表直後は好意的な紹介記事が中心だったのに対し、1週間が経って「プレビュー機能ゆえの互換性リスク」という実務者目線の慎重な論点が複数の媒体から出てきた点が今週の動きとして注目される。特に、Beta参加者と非参加者が同じブックを共有した場合に再計算結果がずれかねないという指摘は、9月の「1セルに複数値」機能でも繰り返し懸念されてきた「新しいデータモデルを組織内でどう段階的に展開するか」という課題の最新版であり、品質管理・ガバナンスの観点から継続して注視したい。
+- 出典:
+  - [Excel ENTITY and Dot Functions Enter Preview: What Changes | Help Desk Geek](https://helpdeskgeek.com/microsoft-excel-entity-dot-functions/)
+  - [Excel ENTITY & Dot Functions, Insiders Copilot Skill Recording | Data Studios](https://www.datastudios.org/post/excel-entity-dot-functions-insiders-copilot-skill-recording)
+  - [Excel Gets 11 New Functions, Power BI Integration, and More Copilot Features | Windows Report](https://windowsreport.com/excel-gets-11-new-functions-power-bi-integration-and-more-copilot-features/)
+
+### 3. ICAEW、「Excelダッシュボード vs Interactive Canvas vs Power BI」比較連載を完結 ― Canvasは「3つの中で最も監査しづらい」と指摘
+
+- 概要: 英国勅許会計士協会(ICAEW)のExcel Communityは、同じ売上データセットから作成した「Excelダッシュボード」「Interactive Canvas」「Power BIレポート」を比較する3部構成の連載記事を、2026年12月11日付の第3回で完結させた。著者のLiam Bastick氏は、その場での自由な質問への対応力ではExcelダッシュボードとCanvasが優れる(Canvasは11個のスライサーで詳細な条件の組み合わせを探索しやすいが、グラフ同士のクロスフィルタには対応していない)一方、定例の売上レポートとしてはPower BIが適していると整理した。監査のしやすさについては、第1回で「3つの中でCanvasが最も監査しづらい」と明言し、Canvasの合計値をExcelダッシュボードの数値と突き合わせる照合ブロックを追加することを提案している。また、Canvasの利用にはCopilotアクセス・Canvas機能自体・VSTACKやCHOOSECOLSといった比較的新しい関数が必要なうえ、Canvasペイン内で完結するため印刷・エクスポートがしづらい点も課題として挙げた。さらに、Excel版(ダッシュボード・Canvasいずれも)は固定範囲を使っているため、来月分のデータをそのまま追加できる状態には「出来上がっていない」とも結論づけている(Power BI側の更新検証は今回のシリーズでは行われていない)。
+- 注目ポイント: 本ノートで10月以降繰り返し取り上げてきたExcel Canvasについて、会計専門家が実データで3つの手法を横並びに検証し、「監査しづらさ」を正面から指摘した点が今週の収穫といえる。10月時点でMVPのWyn Hopkins氏が「計算結果のハードコード」「監査性の弱さ」を指摘していた懸念を、会計実務の観点から裏付ける形になっており、Canvasを本番の経営レポーティングに使う際は照合用のチェック機構を別途用意すべきだという具体的な実務上の示唆を与えている点で、品質管理・内部統制の観点から参考になる記事。
+- 出典:
+  - [Excel dashboard vs Interactive Canvas vs Power BI: part 1 | ICAEW Excel Community](https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2026/excel-dashboard-vs-interactive-canvas-vs-power-bi-part-1)
+  - [Excel dashboard vs Interactive Canvas vs Power BI: part 2 | ICAEW Excel Community](https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2026/excel-dashboard-vs-interactive-canvas-vs-power-bi-part-2)
+  - [Excel dashboard vs Interactive Canvas vs Power BI: part 3 | ICAEW Excel Community](https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2026/excel-dashboard-vs-interactive-canvas-vs-power-bi-part-3)
