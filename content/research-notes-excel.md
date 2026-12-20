@@ -607,3 +607,24 @@ date: 2026-11-29
   - [Excel dashboard vs Interactive Canvas vs Power BI: part 1 | ICAEW Excel Community](https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2026/excel-dashboard-vs-interactive-canvas-vs-power-bi-part-1)
   - [Excel dashboard vs Interactive Canvas vs Power BI: part 2 | ICAEW Excel Community](https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2026/excel-dashboard-vs-interactive-canvas-vs-power-bi-part-2)
   - [Excel dashboard vs Interactive Canvas vs Power BI: part 3 | ICAEW Excel Community](https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2026/excel-dashboard-vs-interactive-canvas-vs-power-bi-part-3)
+
+## 2026-12-20
+
+### 1. Microsoft 365で連続障害 ― 12月12日〜17日の6日間でサインイン障害が4〜6件発生、Excel・Wordのファイルを開けない事例も
+
+- 概要: Microsoftは2026年12月12日から17日にかけて、Microsoft 365全体で複数回のサービス障害を公表した。12月12日の障害(OP1589375)では約8時間にわたりExcel・Wordでサインイン画面自体が読み込めなくなる不具合が発生し、12月14日にはAzure Storageの障害に端を発するネットワークレベルの問題でExcel・サインイン・SharePointへの苦情がDowndetector上で特に多く報告された。さらに12月17日には4回目(集計により6回目とも報じられる)となるサインイン障害(MO1596765)が発生し、約4時間半後に復旧が発表された。Microsoftは並行して、Windows版OfficeアプリでCopilotの再起動のたびにサインインを再要求されるバグについても修正の展開を進めていると案内している。日本でも富士フイルムビジネスイノベーションが12月15日付で顧客向けに、同様の障害(インシデントID:OP1588495)によりExcel・Wordでサインインを求められる事象が発生している旨の注意喚起を出した。
+- 注目ポイント: 本ノートで11月22日分に取り上げた大規模障害の「余波」が一過性では終わらず、1週間のうちに繰り返し発生した点が海外メディア(FourWeekMBA、Office Watch、americanbazaaronlineなど)で「過去6日間で4度目(または6度目)の障害」として大きく報じられた。クラウド版Officeに依存する業務フローが、単発ではなく短期間に繰り返し不安定化するリスクを改めて示す事例であり、オフライン保存・バックアップ運用の重要性という、本ノートが継続的に注視してきた業務継続性・品質管理のテーマと直結する。Fujifilmのように企業が独自に利用者向け注意喚起を出す動きも、現場への影響の大きさを裏付けている。
+- 出典:
+  - [Every Microsoft Outage in December 2026: A Running List | FourWeekMBA](https://fourweekmba.com/microsoft-outages-december-2026/)
+  - [Microsoft 365 Sign-In Outage Is Its 4th Incident in 6 Days | FourWeekMBA](https://fourweekmba.com/ai-microsoft-365-sign-in-outage-is-its-4th-incident-in-6-days/)
+  - [Microsoft's 6th Incident in 6 Days Ends After 4.5 Hours | FourWeekMBA](https://fourweekmba.com/ai-microsofts-6th-incident-in-6-days-ends-after-4-5-hours/)
+  - [Office keeps asking you to sign in? Microsoft's fix is rolling out now | Office Watch](https://office-watch.com/2026/office-keeps-asking-to-sign-in-microsoft-365-outages/)
+  - [Microsoft 365 outage disrupts sign-ins, services restored | American Bazaar](https://americanbazaaronline.com/2026/12/17/microsoft-365-outage-disrupts-sign-ins-services-restored-494808/)
+  - [Microsoft 365の不具合による影響について(お知らせ) | 富士フイルムビジネスイノベーション](https://www.fujifilm.com/fb/ja/support/it-services/it-management/it-expert-services/info/news-20261215)
+
+### 2. 「表計算AIはClaude・ChatGPTがGemini・Copilotに勝る」― Office Watchが同一課題での横並び検証記事を公開
+
+- 概要: Office Watch(Peter Deegan氏)は、Claude・ChatGPT・Gemini・Copilotの4つのAIアシスタントに同じスプレッドシート作成を依頼し、挙動を比較する検証記事を公開した。ClaudeとChatGPTはいずれも回答のたびにスプレッドシートのプレビューをその場で表示し、内容を確認してから追加の指示を出せる(Claudeはサイドペインにプレビュー表示)。一方Geminiは無料のGmailアカウントではプレビューが得られず、結果を見るにはGoogleスプレッドシート側で開く必要がある。CopilotはスプレッドシートではなくCSVでダウンロード可能な「表」を返す形で、著者は「動作はするが、あまり使い勝手が良くない」と評している。
+- 注目ポイント: 本ノートで継続的に追ってきた「ExcelへのAI組み込み競争」(Claude for Excel、Grok for Excel、Gemini in Sheetsなど)について、実際に同じタスクで4ツールを横並びにした具体的な検証記事である点が実務者の関心を集めそうだ。結果をその場でプレビューし検証できるかどうかという「出力の確認しやすさ」は、AIの計算結果を鵜呑みにしないための品質管理上の要点であり、本ブログが繰り返し取り上げてきた「AIが仕上げた計算結果を誰がどう検証するか」というテーマとも重なる。Copilotが表計算ソフト本来の操作感から離れた「CSVダウンロード」止まりだったという指摘は、Microsoft自身の製品だけに意外性を持って受け止められている。
+- 出典:
+  - [Best AI for Spreadsheets: Why Claude and ChatGPT Beat Gemini and Copilot | Office Watch](https://office-watch.com/2026/best-ai-for-spreadsheets/)
