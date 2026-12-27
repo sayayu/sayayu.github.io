@@ -628,3 +628,24 @@ date: 2026-11-29
 - 注目ポイント: 本ノートで継続的に追ってきた「ExcelへのAI組み込み競争」(Claude for Excel、Grok for Excel、Gemini in Sheetsなど)について、実際に同じタスクで4ツールを横並びにした具体的な検証記事である点が実務者の関心を集めそうだ。結果をその場でプレビューし検証できるかどうかという「出力の確認しやすさ」は、AIの計算結果を鵜呑みにしないための品質管理上の要点であり、本ブログが繰り返し取り上げてきた「AIが仕上げた計算結果を誰がどう検証するか」というテーマとも重なる。Copilotが表計算ソフト本来の操作感から離れた「CSVダウンロード」止まりだったという指摘は、Microsoft自身の製品だけに意外性を持って受け止められている。
 - 出典:
   - [Best AI for Spreadsheets: Why Claude and ChatGPT Beat Gemini and Copilot | Office Watch](https://office-watch.com/2026/best-ai-for-spreadsheets/)
+
+## 2026-12-27
+
+### 1. Copilot編集を「個別に取り消せる」ように ― Excel公式ブログ「Your Workbook, Your Call」でレビュー・フィルタ機能を正式解説
+
+- 概要: Microsoftは2026年12月16日、Excel公式ブログで「Your Workbook, Your Call: Review, Filter, and Undo」と題した記事を公開し、Copilot in Excelの編集内容をより細かく制御できる新機能を解説した。Copilotへの1回の依頼ごとに、変更されたセルやオブジェクトへジャンプできる「レビュー編集(Review edits)」パネルが表示され、依頼単位で変更点を要約表示できるほか、気になる変更だけを個別に取り消したり、その依頼による変更をすべて一括で取り消す「Undo all」も選べるようになった。あわせて、従来からある変更履歴表示機能「Show Changes」にもフィルタが追加され、Copilotによる変更だけを抽出する・日付範囲を指定する・変更の種類ごとに絞り込むといった操作が可能になった。ただし、この取り消し機能はあくまでその場の依頼単位の取り消しであり、過去のバージョンへ丸ごと戻すには引き続き「バージョン履歴」機能が必要で、他の共同編集者が作業を続けると取り消し操作自体が使えなくなる場合もあると注記されている。Neowin・Windows Report・Digital Trendsなど複数の海外メディアが12月17日前後に取り上げた。
+- 注目ポイント: 「AIが加えた変更を丸ごと信用せず、どこをどう変えたかを後から個別に検証・取り消せるようにする」という設計思想そのものが、本ノートが継続的に注目してきた「AIが仕上げた計算結果を誰がどう検証するか」という品質管理テーマに正面から応える機能であり、特に共同編集中のブックで「Copilotがどのセルをいつ変えたか」を他人の編集と区別してフィルタできる点は、複数人運用の業務ブックの監査性を高める実務的な改善として評価できる。一方で、取り消し操作自体にも「他の編集が入ると失効しうる」という制約がある点は、AIによる変更管理の難しさが完全には解消されていないことも示している。
+- 出典:
+  - [Your Workbook, Your Call: Review, Filter, and Undo | Microsoft Excel Blog (Tech Community)](https://techcommunity.microsoft.com/blog/excelblog/your-workbook-your-call-review-filter-and-undo/4573869)
+  - [Microsoft Excel will give you more control over Copilot edits | Neowin](https://www.neowin.net/news/microsoft-excel-will-give-you-more-control-over-copilot-edits/)
+  - [Excel's new Copilot feature lets you watch, review, and undo AI-generated changes | Windows Report](https://windowsreport.com/excel-new-copilot-feature-lets-you-watch-review-and-undo-ai-generated-changes/)
+  - [Excel now lets you undo individual Copilot edits instead of rolling back the whole batch | Digital Trends](https://digitaltrends.com/computing/excel-now-lets-you-undo-individual-copilot-edits-instead-of-rolling-back-the-whole-batch)
+
+### 2. ナデラCEO「以前はCopilotに複雑なExcel作業は任せられなかった」― Claudeモデル採用でようやく実用域にと発言し波紋
+
+- 概要: 米Microsoftのサティア・ナデラCEOは2026年12月初め、ジャーナリストAlex Heath氏のポッドキャスト「Sources」に出演し、Copilot in Excelがこれまで複雑な多シート構成の業務モデルを組み立てられるレベルに達していなかったことを認めた上で、今ではAnthropicのClaudeモデルなどを使うことで、複雑なモデルの構築とその内容への質問・修正指示の両方がようやくできるようになったと述べた。Windows LatestやフランスのClubicなど複数メディアがこの発言を報じ、Copilot in ExcelのモデルセレクターにはClaude Opus 4.7が追加され、Copilot Cowork・Copilot Studioに続きExcelへの展開も進んでいることが紹介されている。ドイツのBorncityは、この強化後もエラーが起こり得るため、財務上の意思決定を丸ごと委ねるべきではないと注記を添えて報じた。
+- 注目ポイント: Microsoft自身のCEOが「これまでモデルの性能が追いついていなかった」と率直に認めた上で、自社のCopilotに競合であるAnthropic製のAIモデルを組み込むことで実用性を引き上げたと公言した点が、企業トップの発言としては異例の率直さだとして注目されている。本ノートで継続的に追ってきた「ExcelのCopilotで選べるAIモデルが増え続ける」流れの延長にある話題だが、「複雑な表計算モデルの構築・検証にはどのAIモデルが向くか」という実務的な関心が、現場の検証記事だけでなく経営トップの発言という形でも裏付けられた点が興味深い。同時に、Borncityの指摘のとおり「モデルが強化されても誤りは起こり得る」という留保は、本ブログが繰り返し取り上げてきたAI出力の検証可能性というテーマとも重なる。
+- 出典:
+  - ["Up to now, we've not had the models that were good enough": Satya Nadella admits Copilot couldn't do complex Excel work... and now it can even use Claude | Windows Latest](https://windowslatest.com/2026/12/03/up-to-now-weve-not-had-the-models-that-were-good-enough-satya-nadella-admits-copilot-couldnt-do-complex-excel-work-as-businesses-paid-30-a-month-and-now-it-can-even-use-claude/)
+  - [Copilot, Excel et Claude : Microsoft a dû s'appuyer sur Anthropic pour rattraper le retard | Clubic](https://www.clubic.com/actualite-642493-copilot-excel-et-claude-microsoft-a-du-s-appuyer-sur-anthropic-pour-rattraper-le-retard.html)
+  - [Copilot in Excel: Nadella räumt Schwächen bei komplexen Tabellen ein | Born's Tech and Windows World](https://borncity.com/news/copilot-in-excel-nadella-raeumt-schwaechen-bei-komplexen-tabellen-ein/)
